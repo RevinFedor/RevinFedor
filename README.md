@@ -2,6 +2,8 @@
 
 I build Electron apps, MCP servers, semantic search, browser automation, and orchestration layers around real agent workflows.
 
+**Contact:** [Telegram @f9922](https://t.me/f9922)
+
 Most of my work sits in the gap between "LLM chat" and "usable system": terminal orchestration, desktop AI shells, Telegram/Reddit/browser parsing, documentation routing, and note systems that can feed all of that back into an agent.
 
 ## Building A Local AI Stack
@@ -40,4 +42,5 @@ Most of my work sits in the gap between "LLM chat" and "usable system": terminal
 - turning project documentation into something an agent can actually use
 - building reusable infrastructure around parsing, indexing, and orchestration
 
-_Last updated: June 2026_
+For work, collaboration, or technical discussion: [Telegram @f9922](https://t.me/f9922)
+
