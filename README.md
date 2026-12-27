@@ -1,46 +1,38 @@
-# Local-First AI Tooling
+# Fedor Revin
 
-I build Electron apps, MCP servers, semantic search, browser automation, and orchestration layers around real agent workflows.
+I build custom infrastructure for working with AI agents. No abstract buzzwords — everything is shown through real cases and logs.
 
-**Contact:** [Telegram @f9922](https://t.me/f9922)
+**[f9922.dev](https://f9922.dev)** · **[Engineering notes](https://f9922.dev/cases)** · **[Telegram @f9922](https://t.me/f9922)**
 
-Most of my work sits in the gap between "LLM chat" and "usable system": terminal orchestration, desktop AI shells, Telegram/Reddit/browser parsing, documentation routing, and note systems that can feed all of that back into an agent.
+## Flagship
 
-## Building A Local AI Stack
+- **[Noted Terminal (`custom-terminal`)](https://github.com/RevinFedor/custom-terminal)** ([overview](https://f9922.dev/noted-terminal)) — desktop workspace for parallel Claude Code, Codex, Antigravity, and Pi sessions where tabs talk to each other, delegate tasks to different roles and models, customize behavior through injected prompts and rules, and run `Run After` queues.
 
-- [custom-terminal](https://github.com/RevinFedor/custom-terminal) — orchestration layer for Claude/Codex tabs with transcript parsing, timeline/history, cross-session access, PTY control, and deterministic mobile sync.
-- [ai-mac-electron](https://github.com/RevinFedor/ai-mac-electron) — Mac-side desktop AI app with voice dictation, overlay chat, prompt library, MCP integrations, and iPhone control APIs.
-- [sc-desktop](https://github.com/RevinFedor/sc-desktop) — Electron + MCP hub for Telegram, Reddit, browser-only parsing, semantic indexing, and research job orchestration.
-- [gt-editor](https://github.com/RevinFedor/gt-editor) — Markdown workspace with conceal mode, semantic search, project windows, fold-aware editing, and AI-aware note workflows.
-- [docs_search_mcp](https://github.com/RevinFedor/docs_search_mcp) — semantic router that tells an agent which docs to read before editing code.
-- [main-ios-app](https://github.com/RevinFedor/main-ios-app) — native iPhone control surface for the Mac-side AI stack.
+## Standalone Tools
 
-## What I Like Building
+- **[Docs Search MCP](https://github.com/RevinFedor/docs_search_mcp)** ([write-up](https://f9922.dev/cases/docs-search)) — hybrid semantic + lexical MCP router that helps agents find the exact lines they need in project documentation.
+- **[Live Browser MCP](https://github.com/RevinFedor/live-browser-mcp)** ([npm](https://www.npmjs.com/package/live-browser-mcp)) — standalone MCP server + unpacked Chromium extension (`npx -y live-browser-mcp`) that lets AI agents work inside your live logged-in browser tabs instead of a fresh headless Chrome.
 
-- local AI workflows that do not depend on fragile hosted abstractions
-- MCP servers that expose real data and real tools instead of toy demos
-- semantic search over docs, chats, and notes
-- desktop apps that coordinate multiple agents instead of wrapping a single prompt box
-- browser automation that works against real logged-in sessions and messy production UI
+## Engineering Notes
 
-## Tech Stack
+- [How to Make AI Agents Find the Right Rules in Large Project Docs](https://f9922.dev/cases/docs-search)
+- [How Automated Checks on My AI Agents Missed Real-World Breakage](https://f9922.dev/cases/who-checks-agents)
+- [Where a Cheap AI Model Is Enough and Where You Need a Stronger One](https://f9922.dev/cases/ai-models-2026-11)
+
+## Rest of the Local Stack
+
+- **[main-ios-app](https://github.com/RevinFedor/main-ios-app)** — native iPhone control surface for Mac-side AI sessions and voice workflows.
+- **[ai-mac-electron](https://github.com/RevinFedor/ai-mac-electron)** — Mac desktop AI assistant with voice dictation, overlay chat, and prompt workflows.
+- **[gt-editor](https://github.com/RevinFedor/gt-editor)** — local Markdown workspace with inline rendering, semantic search, and project memory.
+- **[sc-desktop](https://github.com/RevinFedor/sc-desktop)** — Electron + MCP hub for parsing, semantic indexing, and browser-based research orchestration.
+
+## Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square&logo=electron&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-Local%20Agents-111827?style=flat-square)
-![Browser Automation](https://img.shields.io/badge/Browser-Automation-0F172A?style=flat-square)
-
-## Current Focus
-
-- making multi-agent desktop workflows feel deterministic instead of magical
-- turning project documentation into something an agent can actually use
-- building reusable infrastructure around parsing, indexing, and orchestration
-
-For work, collaboration, or technical discussion: [Telegram @f9922](https://t.me/f9922)
-
